@@ -1,14 +1,14 @@
 <div align="center">
 
-<!-- High-Tech Modern Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=200&section=header&text=NISHAN%20WIJERATHNA&fontSize=38&fontColor=58a6ff&animation=twinkling&fontAlignY=40&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20Developer&descAlignY=62&descAlign=50" width="100%" />
+<!-- Modern Glowing Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&customColorList=10,20,30&height=220&section=header&text=NISHAN%20WIJERATHNA&fontSize=40&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Full%20Stack%20Developer&descAlignY=62&descAlign=50" width="100%" />
 
 <br/>
 
-<!-- Sleek Minimal Badges -->
+<!-- Modern Status Badges -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Software_Engineering-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" />
-  <img src="https://img.shields.io/badge/Status-Building_%26_Learning-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=58a6ff" />
+  <img src="https://img.shields.io/badge/Focus-Software_Engineering-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" />
+  <img src="https://img.shields.io/badge/Status-Building_%26_Learning-161b22?style=for-the-badge&logo=visualstudiocode&logoColor=58a6ff" />
 </p>
 
 <!-- Live Profile Counter -->
@@ -20,9 +20,9 @@
 
 ---
 
-### 👨‍💻 Executive Summary
+### 👨‍💻 About Me
 
 ```text
-> Student @ National Institute of Business Management (NIBM)
-> Passionate about Architecture Design, Full-Stack Engineering, & Cloud Solutions
-> Focused on writing clean, scalable, and maintainable code.
+> Software Engineering Student @ National Institute of Business Management (NIBM)
+> Specialized in Full-Stack Web Architecture, Clean Code Practices & Logic Building.
+> Passionate about turning complex real-world problems into sleek digital products.
