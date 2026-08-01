@@ -48,13 +48,14 @@
 
 ---
 
-### 📊 GitHub Stats & Trophy Showcase
+### 📊 GitHub Stats & Showcase
 
 <div align="center">
 
-<!-- GitHub Stats Cards -->
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" />
+<!-- Stable GitHub Stats Cards -->
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" />
 
 <br/><br/>
 
@@ -68,7 +69,7 @@
 ### 🌐 Contribution Activity
 
 <p align="center">
-  <img src="https://platane.github.io/snk/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nishan-v2&theme=github-compact&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&hide_border=true" alt="Nishan's Activity Graph" />
 </p>
 
 ---
@@ -79,10 +80,12 @@
   <a href="https://linkedin.com" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your-email@gmail.com">
+  &nbsp;
+  <a href="mailto:indeewara2008@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://discord.com" target="_blank">
+  &nbsp;
+  <a href="https://discord.com/users/itz_nishan__92547" target="_blank">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
 </p>
