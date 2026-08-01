@@ -48,21 +48,28 @@
 
 ---
 
-### 📊 GitHub Trophies & Stats
+### 📊 GitHub Stats & Trophy Showcase
 
 <div align="center">
 
-<!-- Stable GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=Nishan-v2&theme=darkhub&no-frame=true&no-background=true&margin-w=15" alt="Nishan-v2 Trophies" />
+<!-- GitHub Stats Cards -->
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" />
 
 <br/><br/>
 
-<!-- Stable GitHub Stats & Streak Cards -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" />
+<!-- Contribution Streak Stats -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nishan-v2&theme=dark&hide_border=true" />
 
 </div>
+
+---
+
+### 🌐 Contribution Activity
+
+<p align="center">
+  <img src="https://platane.github.io/snk/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+</p>
 
 ---
 
@@ -72,11 +79,9 @@
   <a href="https://linkedin.com" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  &nbsp;
   <a href="mailto:your-email@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  &nbsp;
   <a href="https://discord.com" target="_blank">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
