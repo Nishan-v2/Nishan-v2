@@ -52,7 +52,7 @@
 
 <div align="center">
 
-<!-- Reliable Stats Cards Links -->
+<!-- GitHub Stats Cards -->
 <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" />
 <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" />
 
@@ -65,10 +65,10 @@
 
 ---
 
-### 🌐 Contribution Activity Snake Animation
+### 🌐 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Nishan-v2/Nishan-v2/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  <img src="https://platane.github.io/snk/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 </p>
 
 ---
