@@ -53,14 +53,20 @@
 <div align="center">
 
 <!-- Stable GitHub Stats Cards -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Nishan-v2&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Nishan's GitHub Stats" />
+</a>
 &nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" />
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Nishan-v2&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+</a>
 
 <br/><br/>
 
-<!-- Contribution Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nishan-v2&theme=dark&hide_border=true" />
+<!-- Stable Contribution Streak Stats -->
+<a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+  <img src="https://streak-stats.demolab.com/?user=Nishan-v2&theme=dark&hide_border=true" alt="GitHub Streak" />
+</a>
 
 </div>
 
